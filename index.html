@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AGENT NOVA | AI 에이전트 10종 심층 조사 (2026.12.15)</title>
+<meta name="description" content="에이닷올, 이음큐브, 톡톡박사, 버드, 카나나 스페이스, 제미나이 에이전트, 뮤즈, 닷츠, 클로드 듀엣, 피클. 한국에서 맞붙는 AI 에이전트 10종을 각각 1000자 이상으로 조사했습니다.">
+<meta property="og:title" content="AGENT NOVA | AI 에이전트 10종 심층 조사">
+<meta property="og:description" content="온라인이라는 우주에서 새롭게 떠오르는 별, AI 에이전트를 한 곳에서 비교합니다.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--bg:#000;--fg:#fff;--mute:rgba(255,255,255,.62);--line:rgba(255,255,255,.16);--glass:rgba(255,255,255,.07);--font:Poppins,Pretendard,"Pretendard Variable","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{word-break:keep-all;background:var(--bg);color:var(--fg);font-family:var(--font);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased;letter-spacing:-.01em}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;color:inherit;cursor:pointer;background:none;border:0}
+#stars{position:fixed;inset:0;z-index:0;pointer-events:none}
+.aurora{position:absolute;inset:0;overflow:hidden;z-index:0}
+.aurora i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.7;mix-blend-mode:screen;animation:float 18s ease-in-out infinite alternate}
+.aurora i:nth-child(1){width:60vw;height:22vw;left:-8vw;top:6vh;background:linear-gradient(90deg,#ff7a00,#ffb300);transform:rotate(18deg)}
+.aurora i:nth-child(2){width:70vw;height:14vw;left:22vw;top:10vh;background:linear-gradient(90deg,#fff3a0,#00ff9d,#00b86b);transform:rotate(24deg);animation-delay:-4s}
+.aurora i:nth-child(3){width:46vw;height:18vw;right:-6vw;top:26vh;background:linear-gradient(90deg,#ff5a00,#c60000);transform:rotate(30deg);animation-delay:-8s}
+.aurora i:nth-child(4){width:18vw;height:18vw;left:52vw;top:52vh;background:#0a3cff;opacity:.55;animation-delay:-2s}
+.aurora i:nth-child(5){width:30vw;height:12vw;left:-6vw;top:38vh;background:#0b8a3a;opacity:.6;animation-delay:-6s}
+@keyframes float{from{translate:0 0;scale:1}to{translate:3vw 3vh;scale:1.12}}
+header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:22px 5vw;transition:background .3s,backdrop-filter .3s}
+header.solid{background:rgba(0,0,0,.6);backdrop-filter:blur(14px)}
+.logo{font-weight:800;font-size:30px;letter-spacing:-.04em;display:flex;align-items:center;gap:2px}
+.logo b{display:inline-grid;place-items:center;width:.9em;height:.9em;border-radius:50%;background:#fff;color:#000;font-size:.8em;margin:0 1px;line-height:1}
+nav{display:flex;align-items:center;gap:38px;font-size:17px;font-weight:400}
+nav a{opacity:.92;transition:opacity .2s}nav a:hover{opacity:.55}
+.contact{border:1.5px solid #b97dff;border-radius:99px;padding:8px 20px;background:rgba(0,0,0,.25)}
+.menu-btn{display:none;font-size:26px}
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 5vw 11vh;overflow:hidden}
+.hero h1{word-break:keep-all;position:relative;z-index:2;font-size:clamp(30px,4.5vw,66px);font-weight:200;line-height:1.28;letter-spacing:-.04em;max-width:1100px}
+.hero h1 b{font-weight:700}
+.hero p.sub{position:relative;z-index:2;margin-top:18px;font-size:clamp(16px,1.6vw,22px);color:#fff;font-weight:300}
+.cta{position:relative;z-index:2;margin-top:34px;display:inline-flex;align-items:center;gap:10px;align-self:flex-start;padding:16px 30px;border-radius:99px;background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.4);backdrop-filter:blur(10px);font-weight:500;transition:transform .2s,background .2s}
+.cta:hover{transform:translateY(-3px);background:rgba(255,255,255,.2)}
+.scroll-hint{position:absolute;right:9vw;bottom:11vh;z-index:2;display:flex;gap:18px;align-items:flex-end;font-weight:300;font-size:17px;line-height:1.4}
+.scroll-hint span{display:block;width:1px;height:64px;background:#fff;position:relative;animation:down 2s infinite}
+.scroll-hint span::after{content:"";position:absolute;bottom:0;left:-5px;width:10px;height:10px;border-right:1px solid #fff;border-bottom:1px solid #fff;transform:rotate(45deg)}
+@keyframes down{0%,100%{transform:translateY(0)}50%{transform:translateY(10px)}}
+section{position:relative;z-index:2;padding:130px 5vw}
+.eyebrow{font-size:14px;letter-spacing:.3em;text-transform:uppercase;color:#b9a2ff;font-weight:500;margin-bottom:18px}
+h2{font-size:clamp(30px,4vw,56px);font-weight:200;line-height:1.25;letter-spacing:-.04em;max-width:900px}
+h2 b{font-weight:700}
+.lead{margin-top:22px;color:var(--mute);max-width:720px;font-size:18px;font-weight:300}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s}
+.reveal.in{opacity:1;transform:none}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:60px}
+.stat{border-top:1px solid var(--line);padding-top:18px}
+.stat strong{display:block;font-size:clamp(36px,4.5vw,64px);font-weight:600;letter-spacing:-.04em}
+.stat span{color:var(--mute);font-size:15px}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:48px 0 34px}
+.tab{padding:10px 22px;border-radius:99px;border:1px solid var(--line);font-size:15px;transition:all .2s}
+.tab:hover{border-color:#fff}
+.tab.on{background:#fff;color:#000;border-color:#fff;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:22px}
+.card{--h:200;position:relative;text-align:left;border:1px solid var(--line);border-radius:26px;padding:28px;background:linear-gradient(160deg,hsla(var(--h),90%,55%,.16),rgba(255,255,255,.03) 55%);overflow:hidden;transition:transform .35s,border-color .35s;display:flex;flex-direction:column;min-height:330px}
+.card::before{content:"";position:absolute;width:240px;height:240px;right:-90px;top:-90px;border-radius:50%;background:hsl(var(--h),95%,55%);filter:blur(70px);opacity:.38;transition:opacity .4s,transform .6s}
+.card:hover{transform:translateY(-8px);border-color:hsla(var(--h),90%,70%,.8)}
+.card:hover::before{opacity:.75;transform:scale(1.4)}
+.card>*{position:relative}
+.card .no{font-size:14px;color:var(--mute);letter-spacing:.2em}
+.card h3{font-size:30px;font-weight:600;letter-spacing:-.04em;margin-top:14px;line-height:1.15}
+.card .en{font-size:14px;color:var(--mute);font-weight:300;margin-top:2px}
+.card p{margin-top:16px;color:rgba(255,255,255,.85);font-weight:300;font-size:16px;flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{font-size:12.5px;padding:5px 12px;border-radius:99px;border:1px solid var(--line);color:rgba(255,255,255,.85)}
+.chip.live{border-color:#2dffa0;color:#2dffa0}.chip.soon{border-color:#ffc53d;color:#ffc53d}
+.card .more{margin-top:18px;font-size:14px;font-weight:500;display:flex;justify-content:space-between;align-items:center}
+.tablewrap{margin-top:50px;overflow-x:auto;border:1px solid var(--line);border-radius:22px;background:var(--glass);backdrop-filter:blur(8px)}
+table{border-collapse:collapse;min-width:980px;width:100%;font-size:15px}
+th,td{padding:16px 18px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:500;color:#b9a2ff;font-size:13px;letter-spacing:.08em;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td b{font-weight:600}td.dim{color:var(--mute);font-weight:300}
+tbody tr{cursor:pointer;transition:background .2s}tbody tr:hover{background:rgba(255,255,255,.07)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.step{border:1px solid var(--line);border-radius:26px;padding:34px;background:var(--glass)}
+.step em{font-style:normal;font-family:Poppins;font-size:56px;font-weight:200;background:linear-gradient(90deg,#ffb300,#00ff9d,#8f6bff);-webkit-background-clip:text;color:transparent}
+.step h3{font-size:24px;font-weight:600;margin:10px 0}
+.step p{color:var(--mute);font-weight:300}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px;margin-top:56px}
+blockquote{border:1px solid var(--line);border-radius:26px;padding:30px;background:var(--glass)}
+blockquote p{font-size:20px;font-weight:300;line-height:1.5}
+blockquote footer{margin-top:16px;color:var(--mute);font-size:14px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:56px}
+.col{border-bottom:1px solid var(--line);padding-bottom:26px}
+.col small{color:#b9a2ff;letter-spacing:.14em;font-size:12px}
+.col h3{font-size:23px;font-weight:600;margin:10px 0;letter-spacing:-.03em}
+.col p{color:var(--mute);font-weight:300}
+footer.site{position:relative;z-index:2;padding:70px 5vw 120px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer.site .logo{color:#fff;margin-bottom:14px}
+/* modal */
+.modal{position:fixed;inset:0;z-index:100;display:none;background:rgba(0,0,0,.78);backdrop-filter:blur(10px);overflow-y:auto}
+.modal.open{display:block}
+.sheet{--h:200;position:relative;max-width:980px;margin:5vh auto;border:1px solid var(--line);border-radius:30px;background:#07070b;overflow:hidden;animation:pop .35s ease}
+@keyframes pop{from{opacity:0;transform:translateY(30px) scale(.98)}to{opacity:1;transform:none}}
+.sheet::before{content:"";position:absolute;width:520px;height:340px;left:-120px;top:-170px;border-radius:50%;background:hsl(var(--h),95%,55%);filter:blur(100px);opacity:.5}
+.sheet>*{position:relative}
+.sheet-in{padding:clamp(26px,5vw,60px)}
+.close{position:absolute!important;right:22px;top:20px;z-index:5;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:rgba(0,0,0,.5);font-size:22px}
+.sheet h2{font-weight:700;font-size:clamp(34px,5vw,58px)}
+.sheet .tag{margin-top:12px;font-size:20px;font-weight:300;color:rgba(255,255,255,.9)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:32px 0}
+.fact{background:#0b0b10;padding:16px 18px}.fact small{display:block;color:#b9a2ff;font-size:12px;letter-spacing:.1em}.fact span{font-size:15px}
+.sec h4{font-size:22px;font-weight:600;margin:38px 0 12px;letter-spacing:-.03em;display:flex;gap:10px;align-items:baseline}
+.sec h4 i{font-style:normal;font-family:Poppins;font-weight:300;color:#b9a2ff;font-size:15px}
+.sec p{font-size:17px;font-weight:300;color:rgba(255,255,255,.88);line-height:1.85;word-break:keep-all}
+.count{margin-top:34px;font-size:13px;color:var(--mute)}
+.src{margin-top:34px;border-top:1px solid var(--line);padding-top:22px}
+.src h5{font-size:13px;letter-spacing:.14em;color:#b9a2ff;font-weight:500;margin-bottom:10px}
+.src a{display:block;padding:7px 0;color:rgba(255,255,255,.85);font-size:15px;border-bottom:1px dashed var(--line);word-break:break-all}.src a:hover{color:#fff;text-decoration:underline}
+.pn{display:flex;justify-content:space-between;margin-top:34px;gap:12px}
+.pn button{padding:12px 22px;border:1px solid var(--line);border-radius:99px;font-size:15px}.pn button:hover{background:#fff;color:#000}
+/* side */
+.side{position:fixed;right:0;bottom:6vh;z-index:60;width:64px;background:rgba(210,210,210,.9);color:#222;display:flex;flex-direction:column;backdrop-filter:blur(6px)}
+.side a,.side button{padding:12px 0 9px;text-align:center;font-size:11px;color:#222;display:block;width:100%;line-height:1.2}
+.side a+a,.side button+a,.side a+button{border-top:1px solid rgba(0,0,0,.25)}
+.side svg{display:block;margin:0 auto 4px;width:26px;height:26px}
+.side :hover{background:#fff}
+@media(max-width:860px){
+ nav{position:fixed;inset:0;background:rgba(0,0,0,.95);flex-direction:column;justify-content:center;gap:28px;font-size:24px;display:none}
+ nav.open{display:flex}.menu-btn{display:block;z-index:70}
+ .stats{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr}
+ .scroll-hint{display:none}section{padding:90px 6vw}.side{width:52px;bottom:3vh}.side svg{width:22px;height:22px}
+ .aurora i:nth-child(1){width:110vw;height:40vw}.aurora i:nth-child(2){width:120vw;height:30vw}.aurora i:nth-child(3){width:90vw;height:34vw}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas>
+<header id="hd">
+ <a href="#top" class="logo" aria-label="AGENT NOVA">AGENT N<b>O</b>VA</a>
+ <nav id="nav">
+  <a href="#about">About</a><a href="#service">Agents</a><a href="#compare">Compare</a><a href="#process">Process</a><a href="#reviews">Reviews</a><a href="#column">Column</a>
+  <a href="#service" class="contact">Contact</a>
+ </nav>
+ <button class="menu-btn" id="mb" aria-label="메뉴">≡</button>
+</header>
+
+<div class="hero" id="top">
+ <div class="aurora"><i></i><i></i><i></i><i></i><i></i></div>
+ <h1>온라인이라는 우주에서 <b>새롭게 떠오르는 별,</b><br>AI 에이전트 <b>10종을 조사했습니다.</b></h1>
+ <p class="sub">2026년 12월 15일 기준 · 에이전트마다 1000자 이상 심층 분석</p>
+ <a class="cta" href="#service">에이전트 보러가기 <span>→</span></a>
+ <div class="scroll-hint"><span></span><div>AI 에이전트 전쟁<br><b style="font-weight:700">AGENT NOVA</b></div></div>
+</div>
+
+<section id="about">
+ <div class="reveal">
+  <div class="eyebrow">About</div>
+  <h2>답하는 AI에서 <b>일하는 AI</b>로. 12월 한 달에 판이 바뀌었습니다.</h2>
+  <p class="lead">구글이 12월 14일 '제미나이 에이전트'를 한국에 무료 출시하면서 메타 뮤즈, 오픈AI 닷츠, 앤트로픽 클로드 듀엣, 피클이 겨루던 시장에 거대 플랫폼이 가세했습니다. 15일에는 정부 사업 '모두의 AI' 3종이 문을 열었고, 네이버 버드와 카카오 카나나 스페이스는 출시를 앞두고 있습니다. 이 사이트는 그 10종을 같은 기준으로 비교합니다.</p>
+ </div>
+ <div class="stats reveal">
+  <div class="stat"><strong data-n="10">0</strong><span>조사한 AI 에이전트</span></div>
+  <div class="stat"><strong data-n="8">0</strong><span>이미 쓸 수 있는 서비스</span></div>
+  <div class="stat"><strong data-n="2">0</strong><span>출시 전·베타 서비스</span></div>
+  <div class="stat"><strong data-n="1000" data-plus="+">0</strong><span>에이전트별 최소 글자 수</span></div>
+ </div>
+</section>
+
+<section id="service">
+ <div class="reveal">
+  <div class="eyebrow">Service</div>
+  <h2>10개의 별, <b>카드를 눌러 자세히 보세요</b></h2>
+  <p class="lead">각 카드는 상세 보고서로 연결됩니다. 상세 화면에는 핵심 팩트, 1000자 이상의 분석, 출처 링크가 들어 있습니다.</p>
+  <div class="tabs" id="tabs">
+   <button class="tab on" data-f="all">전체 10</button>
+   <button class="tab" data-f="mo">모두의 AI 3</button>
+   <button class="tab" data-f="kr">국내 플랫폼 2</button>
+   <button class="tab" data-f="gl">해외·스타트업 5</button>
+  </div>
+ </div>
+ <div class="grid" id="grid"></div>
+</section>
+
+<section id="compare">
+ <div class="reveal">
+  <div class="eyebrow">Compare</div>
+  <h2>한눈에 보는 <b>비교표</b></h2>
+  <p class="lead">행을 누르면 상세 보고서가 열립니다. 요금과 제공 범위는 수시로 바뀌므로 각 사 공지를 함께 확인하세요.</p>
+ </div>
+ <div class="tablewrap reveal"><table id="tbl"><thead><tr><th>#</th><th>서비스</th><th>회사</th><th>상태</th><th>시점</th><th>요금</th><th>한 줄 특징</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section id="process">
+ <div class="reveal">
+  <div class="eyebrow">Process</div>
+  <h2>나에게 맞는 에이전트 <b>고르는 3단계</b></h2>
+ </div>
+ <div class="steps">
+  <div class="step reveal"><em>01</em><h3>어디서 쓸까</h3><p>카카오톡이면 톡톡박사와 카나나 스페이스, 전화·문자면 에이닷올과 이음큐브(100번), TV면 이음큐브, 구글 계정 중심이면 제미나이 에이전트, 업무 메신저 중심이면 클로드 듀엣입니다.</p></div>
+  <div class="step reveal"><em>02</em><h3>무엇을 맡길까</h3><p>전화 대행과 쇼핑·예약은 피클과 에이닷올, 소셜 맥락과 제휴 쇼핑은 뮤즈, 국내 쇼핑몰 비교는 닷츠, 메일·일정·회의 준비는 제미나이 에이전트와 클로드 듀엣, 공공 서류는 모두의 AI 3종입니다.</p></div>
+  <div class="step reveal"><em>03</em><h3>얼마나 믿을까</h3><p>모든 서비스가 결제·발송 같은 핵심 단계에서 승인을 받습니다. 연결할 계정 범위와 기억 삭제 방법을 확인하고, 처음에는 되돌릴 수 있는 일부터 맡겨 보세요.</p></div>
+ </div>
+</section>
+
+<section id="reviews">
+ <div class="reveal">
+  <div class="eyebrow">Reviews</div>
+  <h2>체험 기사와 공식 발언에서 <b>뽑은 한마디</b></h2>
+ </div>
+ <div class="quotes">
+  <blockquote class="reveal"><p>“일은 잘하지만 눈치 없는 비서 같다.”</p><footer>피클 · 디지털투데이 체험기 (11.06)</footer></blockquote>
+  <blockquote class="reveal"><p>“단순히 답변하거나 작업을 수행하는 에이전트를 넘어 빠르고 안전하게 실제 거래까지 완결하는 것이 핵심 경쟁력.”</p><footer>최수연 네이버 대표 · 버드 · 3분기 콘퍼런스콜 (11.12)</footer></blockquote>
+  <blockquote class="reveal"><p>“우리의 일상은 딱딱 나뉘어 흘러가지 않고 하루 종일 유기적으로 이어진다.”</p><footer>조쉬 우드워드 구글 부사장 · 제미나이 에이전트 (12.14)</footer></blockquote>
+  <blockquote class="reveal"><p>“카나나 스페이스는 카카오톡 어디에서든 지금 하던 일을 멈추지 않고 바로 불러서 사용할 수 있는 AI 서비스.”</p><footer>김대년 카카오 디자인 총괄 · 지디넷코리아 (10.13)</footer></blockquote>
+ </div>
+</section>
+
+<section id="column">
+ <div class="reveal">
+  <div class="eyebrow">Column</div>
+  <h2>조사하며 <b>기억할 점 3가지</b></h2>
+ </div>
+ <div class="cols">
+  <div class="col reveal"><small>NOTE 01</small><h3>출시 전 서비스가 섞여 있습니다</h3><p>네이버 버드는 12월 내 출시 예정이지만 날짜가 미정이고, 카카오 카나나 스페이스는 12월부터 선정자에게 순차 안내하는 비공개 베타입니다. 두 서비스의 기능 설명은 출시 전 보도에 근거합니다.</p></div>
+  <div class="col reveal"><small>NOTE 02</small><h3>한국에서 되는 기능은 다릅니다</h3><p>제미나이 에이전트의 업체 대리 전화와 구글 페이 결제는 미국 먼저입니다. 닷츠는 주문·결제를 사용자가 직접 마칩니다. 발표 영상 속 기능이 한국에 모두 있다고 가정하면 안 됩니다.</p></div>
+  <div class="col reveal"><small>NOTE 03</small><h3>플랫폼의 문이 변수입니다</h3><p>네이버·쿠팡 같은 국내 플랫폼이 외부 에이전트 접근을 어디까지 허용할지가 구도를 좌우한다는 분석이 나옵니다. 네이버 버드가 자기 생태계에 API로 직접 연결하는 이유이기도 합니다.</p></div>
+ </div>
+</section>
+
+<footer class="site">
+ <div class="logo">AGENT N<b>O</b>VA</div>
+ <p>2026년 12월 15일 기준 공개된 보도와 공식 자료를 정리한 조사 페이지입니다. 요금·제공 범위·출시 시점은 바뀔 수 있으며, 확인하지 못한 정보는 본문에 그대로 밝혔습니다. 디자인은 웹노바(webnova.co.kr)의 우주풍 스타일에서 영감을 받았고 로고와 문구는 독자적으로 만들었습니다.</p>
+</footer>
+
+<aside class="side">
+ <button id="toTop"><svg viewBox="0 0 24 24" fill="#222"><path d="M12 4l9 15H3z"/></svg>맨위로</button>
+ <a href="#compare"><svg viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg>비교표</a>
+ <a href="#service"><svg viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6L12 16.6 6.7 19.6l1.1-6L3.4 9.4l6-.8z"/></svg>에이전트</a>
+</aside>
+
+<div class="modal" id="modal" aria-hidden="true"><div class="sheet" id="sheet"></div></div>
+
+<script>
+const AGENTS = [
+{
+ id: "adot-all", no: "01", name: "에이닷올", en: "A.ll", company: "SK텔레콤", group: "mo", groupLabel: "모두의 AI",
+ status: "출시", date: "2026-12-15", price: "무료",
+ tagline: "앱 없이 1532-1000 전화·문자로, 내 번호로 대신 전화까지",
+ hue: 28,
+ facts: [
+  ["출시일", "2026.12.15 (과기정통부 모두의 AI 사업)"],
+  ["요금", "별도 유료 결제 없음 (모두의 AI 3종 공통)"],
+  ["접점", "1532-1000 전화·문자, 앱, PC 웹"],
+  ["기반 모델", "SKT 자체 모델 A.X K2 중심, 국산 모델 활용"],
+  ["핵심 기능", "전화 대신 걸기, 공공 증명서 79종 발급, KTX 예매, 취업 지원"],
+  ["한계", "전화 대신 걸기는 SKT 고객 우선, 전화로 KTX 예매는 준비 중"]
+ ],
+ sources: [
+  ["SK텔레콤 뉴스룸", "https://news.sktelecom.com/233980"],
+  ["디지털데일리 (12.14)", "https://www.ddaily.co.kr/m/page/view/2026121414531550332"],
+  ["노컷뉴스 (12.14)", "https://www.nocutnews.co.kr/news/6621562"],
+  ["노컷뉴스 르포 (12.14)", "https://www.nocutnews.co.kr/news/6621613"]
+ ],
+ body: [
+  {h: "한 줄 정의", p: "에이닷올은 SK텔레콤이 기존 AI 서비스 '에이닷'을 개편해 내놓은 AI 에이전트입니다. 이름은 에이닷에 '모두'를 뜻하는 '올(All)'을 더한 것으로, 누구나 쉽게 쓰는 국민 AI를 지향한다는 뜻을 담았습니다. 과학기술정보통신부의 '모두의 AI(모두아이)' 사업으로 개발되어 2026년 12월 15일 정식 출시됐습니다. 질문에 답하는 데서 그치지 않고, 이용자가 승인한 일상 업무를 대신 처리한다는 점이 이 서비스의 정체성입니다."},
+  {h: "접근 방식: 앱을 깔지 않아도 된다", p: "가장 눈에 띄는 특징은 접근성입니다. 특별번호 1532-1000으로 전화를 걸거나 문자를 보내면 앱 설치나 회원가입 없이 AI와 대화할 수 있습니다. 전화는 통신사와 관계없이 쓸 수 있고, 문자는 SKT 고객이면 단말기와 상관없이, 다른 통신사 고객은 차세대 문자 서비스(RCS)를 지원하는 단말에서만 쓸 수 있습니다. 스마트폰이 낯선 이용자도 평소 쓰던 전화와 문자로 AI를 만나게 하겠다는 설계입니다. 앱과 PC 웹에서도 같은 AI를 쓸 수 있으며, 앱에서 나눈 대화와 '맡긴 일'을 PC 웹에서 이어서 확인할 수 있습니다."},
+  {h: "간판 기능: 전화 대신 걸기", p: "에이닷올의 대표 기능은 '전화 대신 걸기'입니다. 14일 시연에서는 회식 장소를 알아보는 장면이 공개됐습니다. 이용자가 연락처와 용건을 승인하자 AI가 식당에 전화해 다음 주 금요일 저녁 10명이 앉을 별도 공간이 있는지, 콜키지 비용은 얼마인지를 묻고 결과를 정리해 전달했습니다. 핵심은 발신 번호입니다. AI는 이용자 본인의 휴대전화 번호로 전화를 겁니다. 받는 사람은 누가 건 전화인지 알 수 있고 같은 번호로 회신할 수도 있습니다. 통화 중 추가 판단이나 결정이 필요해지면 AI가 임의로 처리하지 않고 이용자에게 다시 확인하도록 설계됐습니다. 대상은 식당 예약, 주차 확인, 약속 조율처럼 본인확인이 필요 없는 일상 통화입니다. 다만 이 기능은 SKT 고객에게 먼저 제공되며, 다른 통신사 고객으로 넓힐지는 SKT가 검토 중이라고 밝혔습니다."},
+  {h: "공공·취업·이동 서비스", p: "공공 영역에서는 이용자 상황에 맞는 정부 혜택을 찾아 안내합니다. 주민등록등본 같은 공공 증명서 79종은 본인인증 앱 'PASS'로 직접 인증한 뒤 앱 안에서 바로 발급받을 수 있습니다. KTX 조회와 예매도 앱에서 가능합니다. 취업 영역에서는 PC 웹에서 AI 검색 기업 라이너의 에이전트를 통해 관심 직무의 채용공고를 찾아 지원 요건을 비교하고, 기업 분석과 이력서·자기소개서 첨삭, 예상 면접 질문 정리까지 받을 수 있으며 매일 정해진 시간에 채용 브리핑도 받습니다. 공식 파트너와는 공식 API로 연동하는 방식이라고 SKT는 설명합니다."},
+  {h: "안전장치와 데이터", p: "SKT는 '안심 실행'을 내세웁니다. 실행은 이용자 승인 뒤에 이뤄지고, 본인인증은 이용자가 직접 합니다. 예매나 발급처럼 결과가 남는 일은 승인 전에 내용을 한 번 더 읽어줍니다. 기반 모델은 독자 파운데이션 모델 A.X K2를 중심으로 국산 AI 모델을 활용하며, SKT가 직접 운영하는 서비스 영역의 데이터는 국내에서 처리·관리한다고 밝혔습니다."},
+  {h: "한계와 앞으로", p: "현장 취재를 담은 노컷뉴스 르포는 '나만의 비서'라는 홍보와 달리 일부 기능이 아직 준비 중이라고 짚었습니다. SKT 김지훈 본부장도 KTX 시간표를 전화로 묻는 시연을 한 뒤, 앱에서는 예약과 결제가 되지만 전화로 예매까지 하는 기능은 준비 중이라고 인정했습니다. SKT는 앞으로 독자 파운데이션 모델 K3 적용, 방송 콘텐츠 특화 데이터 강화, 식당·병원 예약과 모의면접 기반 취업 준비, 결제·인증을 위한 에이전트 페이 환경을 준비하고, 병원·여행·금융·쇼핑으로 범위를 넓히며 Btv와 티맵 같은 미디어·모빌리티 접점까지 확대한다는 구상입니다."}
+ ]
+},
+{
+ id: "eum-cube", no: "02", name: "이음큐브", en: "Eum Cube", company: "KT", group: "mo", groupLabel: "모두의 AI",
+ status: "출시", date: "2026-12-15", price: "무료",
+ tagline: "TV·100번 전화·다음·앱, 네 가지 접점의 생활 밀착형 AI",
+ hue: 190,
+ facts: [
+  ["출시일", "2026.12.15 (과기정통부 모두의 AI 사업)"],
+  ["요금", "별도 유료 결제 없음"],
+  ["접점", "지니TV, KT 100번 전화(통신사 무관), 포털 다음 AI 검색탭, 전용 앱·웹"],
+  ["기반 모델", "KT 믿음, 업스테이지 솔라"],
+  ["핵심 기능", "7대 생활영역 전문 에이전트, 혜택알리미, 청약 공고문 분석"],
+  ["한계", "앱 안 결제는 아직 없음, 코레일 결제는 12월 말 목표, 대신 걸기는 신중"]
+ ],
+ sources: [
+  ["디지털데일리 (12.14)", "https://www.ddaily.co.kr/m/page/view/2026121414531550332"],
+  ["이데일리 (12.14)", "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02542006645678520"],
+  ["디지털투데이 (12.15)", "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722488"],
+  ["노컷뉴스 르포 (12.14)", "https://www.nocutnews.co.kr/news/6621613"]
+ ],
+ body: [
+  {h: "한 줄 정의", p: "이음큐브는 KT 컨소시엄이 과기정통부의 '모두의 AI' 사업으로 내놓은 생활밀착형 AI 서비스입니다. 이름에는 'AI와 모두를 잇는다', 국민의 일상과 다양한 AI 서비스를 유기적으로 연결한다는 뜻이 담겨 있습니다. KT는 사람이 AI를 찾아가는 것이 아니라 AI가 국민의 익숙한 일상으로 먼저 찾아가는 서비스라고 설명합니다. 2026년 12월 15일 정식 서비스를 시작했습니다."},
+  {h: "네 개의 접점", p: "이음큐브의 차별점은 접점의 다양성입니다. 첫째는 약 500만 가구가 쓰는 KT 지니TV입니다. TV를 보다가 궁금한 내용을 음성으로 물으면 답을 받고, 화면에 뜬 QR코드를 찍어 스마트폰에서 이어서 볼 수 있습니다. 뉴스를 보던 농민이 우박 소식을 접한 뒤 과수원 피해 예방법을 묻거나, 은퇴 부부가 난방비 지원 대상인지 확인하는 장면이 예시로 제시됐습니다. 둘째는 KT 고객센터 100번 전화로, 통신사와 관계없이 쓸 수 있고 앱 설치 없이 음성으로 대화합니다. 시연에서는 100번에 전화해 로또 번호를 추천받고 행사장 근처 판매점까지 안내받았습니다. 셋째는 포털 다음의 AI 검색탭과 다음뉴스이며, 다음 검색을 기반으로 뉴스·스포츠·금융 같은 실시간 정보를 제공합니다. 넷째는 전용 모바일 앱과 웹입니다."},
+  {h: "7대 생활영역 전문 에이전트", p: "이음큐브는 부동산·금융·교육·복지·공공행정 등 7대 생활영역의 전문 AI 에이전트를 묶었습니다. 앱의 '발견' 탭이 그 입구입니다. 학생이 수학 문제를 사진으로 올리면 콴다 기반 에이전트가 단계별로 풀어주고, 딥서치 기반 경제 에이전트는 경제 뉴스와 용어를 풀어 설명합니다. 신혼부부가 30쪽짜리 청약 공고문 한글 파일을 올리면 신청 자격을 판단하고, 직방의 실제 매물 데이터와 연계해 보여줍니다. 무신사 상품 검색, KTX 열차 조회, 이사 때 필요한 주소일괄변경, 사주·꿈해몽·연애·식단 같은 일상 대화도 지원합니다."},
+  {h: "혜택알리미와 '찾아가는 AI'", p: "'혜택알리미'는 이용자 상황에 맞는 정부 지원 혜택을 찾아 안내하고, 신청 시기가 다가오거나 새 혜택이 생기면 AI가 먼저 알려줍니다. 첫 아이를 기다리는 임산부가 출산·육아 혜택을 한 번에 확인하는 식입니다. KT는 생성형 AI를 거의 써보지 않은 국민이 약 2800만 명에 이른다고 보고, 전국 매장과 IT 서포터즈가 사용법을 직접 알려주는 '찾아가는 AI'로 이들을 끌어안겠다는 구상을 밝혔습니다. 기능은 '알려주고, 조회하고, 신청하는' 3단계로 넓히는 것이 목표입니다."},
+  {h: "한계와 로드맵", p: "현재 정부 혜택은 조회까지 되고 신청은 정부 사이트로 넘어갑니다. KT는 내년 초 앱 안에서 신청까지 잇겠다는 목표입니다. 노컷뉴스 현장 르포에 따르면 이음큐브 앱 안에서 직접 결제하는 기능은 아직 마련되지 않았고, 코레일 결제를 12월 말까지 붙일 예정이라고 KT 부스 관계자가 말했습니다. 혼자 사는 부모가 받을 수 있는 복지 혜택을 가족이 함께 챙기는 기능은 향후 출시 예정입니다. KT는 본인 번호로 전화를 대신 거는 방식에는 고객이 걱정할 수 있다며 신중한 입장이고, 100번처럼 쉬운 번호로 묻고 답하는 기능부터 진행하고 있습니다. 발견 탭의 전문 에이전트에는 일정 연동·예약·이메일 작성 같은 실행 기능을 더할 계획이지만, 보안이 확인되지 않은 에이전트는 신중하게 들이겠다는 방침입니다. 기반 모델은 KT 믿음과 업스테이지 솔라입니다."}
+ ]
+},
+{
+ id: "toktok", no: "03", name: "톡톡박사", en: "TokTok Doctor", company: "카카오", group: "mo", groupLabel: "모두의 AI",
+ status: "출시", date: "2026-12-15", price: "무료",
+ tagline: "카카오톡 탭 안에서 대화하고, 먼저 말 걸어주는 국민 AI",
+ hue: 52,
+ facts: [
+  ["출시일", "2026.12.15 (과기정통부 모두의 AI 사업)"],
+  ["요금", "별도 유료 결제 없음"],
+  ["접점", "카카오톡 친구·채팅·더보기 탭, PC 웹, 음성"],
+  ["기반 모델", "카카오 카나나, LG AI연구원 엑사원 등 국산 모델"],
+  ["핵심 기능", "선톡, 예약 메시지, KTX 예매, 증명서 발급, 연말정산 안내"],
+  ["한계", "KTX 간편결제 미연동, 전화 이용은 내년 2월, 가게 AI 예약은 '곧'"]
+ ],
+ sources: [
+  ["뉴시스 (12.14)", "https://www.newsis.com/view/NISX20261214_0003907817?pc_view=1"],
+  ["디지털데일리 (12.14)", "https://www.ddaily.co.kr/m/page/view/2026121414531550332"],
+  ["디지털경제뉴스 (12.14)", "https://www.denews.co.kr/news/articleView.html?idxno=43418"],
+  ["노컷뉴스 르포 (12.14)", "https://www.nocutnews.co.kr/news/6621613"],
+  ["머니투데이 (12.02)", "https://www.mt.co.kr/tech/2026/12/03/2026120219454451201"]
+ ],
+ body: [
+  {h: "한 줄 정의", p: "톡톡박사는 카카오 컨소시엄이 모두의 AI 사업으로 만든 대국민 AI 서비스로, 별도 앱 설치 없이 매일 쓰는 카카오톡 안에서 대화하듯 쓰는 AI 비서입니다. 카카오는 LG유플러스를 비롯한 15개 파트너와 컨소시엄을 꾸려 사업자로 선정됐습니다. 머니투데이 보도에 따르면 카카오톡 안의 AI 비서 캐릭터는 '복심이'이고, 정부24 앱을 열지 않고도 필요한 공공서비스를 바로 신청할 수 있게 하는 것이 목표입니다. 2026년 12월 15일 공개됐습니다."},
+  {h: "카카오톡이라는 무기", p: "톡톡박사는 카카오톡의 '친구', '채팅', '더보기' 탭에서 접속해 메시지를 주고받듯 대화합니다. PC 웹에서도 쓸 수 있고 음성으로 묻고 들을 수도 있습니다. 모든 국민이 쓰는 메신저를 입구로 삼았다는 점이 가장 큰 경쟁력입니다. 기반 모델은 카카오의 '카나나'와 LG AI연구원의 '엑사원' 등 국산 AI 모델입니다. 정부는 지난 8월 SK텔레콤·카카오·KT 컨소시엄을 모두의 AI 사업자로 선정하고 엔비디아 B200 GPU 512장을 지원했으며, 내년부터는 서비스 비용도 정부 예산으로 지원할 예정입니다."},
+  {h: "먼저 말 거는 AI, 선톡과 예약", p: "톡톡박사의 능동성은 두 기능에서 드러납니다. '선톡'은 이용자가 놓치기 쉬운 혜택 정보를 AI가 먼저 카카오톡 메시지로 보내주는 기능입니다. '예약'은 매일 아침 날씨나 반복 일정을 정한 시간에 알려주는 기능으로, 예를 들어 '저녁 8시에 혈압약 먹을 시간이라고 알려줘'라고 맡기면 그 시간에 알림이 옵니다. 대화에서 얻은 답변이나 유용한 정보는 카카오톡 친구에게 바로 공유할 수 있습니다. 시니어와 세무 특화라는 성격이 강한 서비스라는 점도 기사에서 확인됩니다."},
+  {h: "생활과 공공 서비스", p: "톡톡박사로 KTX 예매를 진행하면 카카오톡 안에서 인증과 결제가 가능하고, 선물하기에서 선물을 추천받으면 카카오페이로 바로 결제할 수 있습니다. 처방전을 사진으로 찍어 물으면 약 정보를 정리해주고, 연말정산 때는 챙길 서류를 항목별로 안내한 뒤 예상 환급액도 보여줍니다. 공공 서비스는 AI 국민비서와 연계해 국민연금 가입내역을 확인하고 주민등록등본과 가족관계증명서 등을 발급받습니다. 한글 문서 편집과 공공시설 예약도 지원 범위에 들어 있으며, 카카오는 각 기관과 협의해 데이터 보안을 지키며 연동하고 있다고 설명했습니다."},
+  {h: "한계와 로드맵", p: "현장 르포에서는 KTX 예매 시연이 본인 인증 단계에서 막혀 실제 결제 장면을 보지 못했고, 현장 관계자가 '인증만 하면 카드 번호를 입력하고 결제하는 식'이라고 설명했습니다. KTX 예매에는 아직 간편결제가 붙지 않았습니다. 전화로 톡톡박사를 쓰는 기능은 내년 2월부터 이용할 수 있도록 준비 중이며, 손님의 AI가 요청하면 가게의 AI가 예약까지 받아주는 기능은 시점이 '곧'이라고만 소개됐습니다. 카카오는 LG전자 스마트 TV와 소상공인 AI 패키지로 접점을 넓힐 계획입니다. 카카오는 별도로 카카오톡 어디서든 호출하는 개인용 에이전트 '카나나 스페이스'도 준비하고 있어, 톡톡박사가 대중용 공공·생활 비서라면 카나나 스페이스는 개인 비서 역할로 나뉘는 구도입니다."}
+ ]
+}
+];
+
+AGENTS.push(
+{
+ id: "bird", no: "04", name: "버드", en: "Bird", company: "네이버", group: "kr", groupLabel: "국내 플랫폼",
+ status: "출시 임박", date: "2026-12 (이번 달 내 출시 예정)", price: "미정",
+ tagline: "검색·쇼핑·예약·지도·페이를 한 앱으로 잇는 거래 완결형 에이전트",
+ hue: 135,
+ facts: [
+  ["출시", "12월 내 출시 예정, 정확한 날짜 미정 (12.11 보도 기준 이르면 다음 주)"],
+  ["형태", "기존 네이버 앱과 별도의 독립 앱"],
+  ["개발", "네이버 검색 플랫폼 부문"],
+  ["연동", "쇼핑·플레이스·예약·지도·네이버페이 (자체 API)"],
+  ["외부 확장", "별도 브라우저 환경에서 AI가 대행, 제휴 단계적 확대"],
+  ["요금", "공개된 정보 없음"]
+ ],
+ sources: [
+  ["연합뉴스 (12.11)", "https://www.yna.co.kr/view/AKR20261211137000017"],
+  ["아주경제 (12.11)", "https://www.ajunews.com/view/20261211173730557"],
+  ["디지털투데이 (12.11)", "http://www.digitaltoday.co.kr/news/articleView.html?idxno=722186"],
+  ["IT조선 (12.11)", "https://it.chosun.com/news/articleView.html?idxno=3000000003189"],
+  ["아시아경제 (12.12)", "https://view.asiae.co.kr/article/science/2026121209501742339"]
+ ],
+ body: [
+  {h: "한 줄 정의", p: "버드는 네이버가 개발해 온 개인용 AI 에이전트의 서비스명입니다. 12월 11일 정보통신업계 보도를 통해 이름이 알려졌고, 네이버 관계자는 서비스명이 버드가 맞고 이번 달 안에 출시할 계획이지만 구체적인 날짜는 정해지지 않았다고 확인했습니다. 따라서 오늘(12월 15일) 기준으로 이 서비스는 아직 정식 출시 전이며, 아래 내용 중 기능 설명은 출시 전 보도와 네이버 경영진 발언에 근거한 것입니다. 네이버 검색 플랫폼 부문이 개발을 맡았고, 기존 네이버 앱에 기능을 덧붙이는 대신 별도 애플리케이션으로 선보이는 방식입니다."},
+  {h: "무엇을 하는 에이전트인가", p: "버드는 이용자의 질문에 답하고 정보를 제공하는 데서 한 걸음 더 나아가, 필요한 작업을 미리 제안하고 각종 일상 업무를 대행하는 서비스로 소개됩니다. 네이버는 그동안 쇼핑과 지도 같은 개별 서비스에 적용해 온 AI 에이전트 기능을 버드 하나로 통합하는 방향으로 준비해 왔습니다. 대표적인 사례가 올해 9월 네이버 지도에 도입된 '플레이스 에이전트'입니다. 방문자 리뷰와 예약 가능 여부를 바탕으로 장소를 추천하고, 이용자가 날짜·시간·인원을 입력하면 네이버 예약을 쓰는 업체에 예약을 신청할 수 있습니다. 버드는 이런 기능을 쇼핑, 플레이스, 예약, 지도, 페이 전반으로 묶는 그릇이 됩니다."},
+  {h: "차별점: 플랫폼 데이터와 거래 완결", p: "버드의 핵심 구상은 네이버가 쌓아 온 데이터를 에이전트에 연결하는 것입니다. 검색 기록, 리뷰, 네이버페이와 멤버십 결제 이력 등으로 이용자의 의도를 파악하고, 상품 추천이나 장소 검색이 실제 구매와 예약으로 이어지게 하는 것이 목표입니다. 최수연 네이버 대표는 지난달(11월 12일) 3분기 실적발표 콘퍼런스콜에서 단순히 답변하거나 작업을 수행하는 에이전트를 넘어 빠르고 안전하게 실제 거래까지 완결하는 것이 네이버 에이전트의 핵심 경쟁력이라고 강조했습니다. 정보를 찾는 단계와 실제 서비스를 이용하는 단계 사이의 절차를 줄이려는 전략으로 풀이됩니다."},
+  {h: "외부 서비스 확장 방식", p: "네이버는 자체 플랫폼 밖으로도 버드의 활용 범위를 넓히려 합니다. 직접 연동되지 않은 외부 서비스는 별도로 마련된 브라우저 환경에서 AI가 이용자를 대신해 작업을 수행하는 방식입니다. 동시에 외부 사업자와 제휴해 공식 연동 대상을 단계적으로 늘릴 계획입니다. 이 구조는 해외 에이전트들이 클라우드 가상 컴퓨터와 브라우저를 쓰는 방식과 닮았고, 플랫폼 기업이 외부 에이전트의 접근을 어디까지 허용할지가 시장 구도를 좌우할 변수로 꼽힙니다. 버드는 반대로 자기 생태계 안에서는 API로 직접 연결해 속도와 신뢰성을 확보하겠다는 쪽입니다."},
+  {h: "안전 설계와 경쟁 구도", p: "IT조선은 버드도 다른 AI 에이전트처럼 결제와 예약 확정 같은 주요 작업은 이용자가 직접 결정하도록 설계됐고, 이메일 발송과 일정 등록 등도 이용자의 사전 확인을 거쳐 실행하는 방식이라고 전했습니다. 경쟁 상대는 먼저 국내에 자리 잡은 피클과 메타 뮤즈입니다. 와이즈앱·리테일 집계로 10일 하루 기준 피클은 일간 이용자 98만 명·설치 202만 명, 뮤즈는 일간 이용자 27만 명·설치 40만 명이었습니다. 버드는 검색·쇼핑·결제라는 일상의 거래 접점을 직접 쥔 네이버의 강점을 앞세우되, 정식 출시 전이므로 실제 기능 범위와 요금은 출시 후 다시 확인해야 합니다."}
+ ]
+},
+{
+ id: "kanana-space", no: "05", name: "카나나 스페이스", en: "Kanana Space", company: "카카오", group: "kr", groupLabel: "국내 플랫폼",
+ status: "비공개 베타(CBT)", date: "2026-12 (선정자 순차 안내)", price: "미정",
+ tagline: "카카오톡 어디서든 두 손가락 스와이프로 부르는 라이언 AI 비서",
+ hue: 48,
+ facts: [
+  ["공개", "2026.10.13 if(kakao)26에서 발표"],
+  ["단계", "12월부터 사전신청자 중 선정자 대상 CBT, 사전신청만으로 이용 확정 아님"],
+  ["호출 방식", "카카오톡 화면을 두 손가락으로 쓸기 (플로팅 버튼 전환 가능)"],
+  ["캐릭터", "첫 페르소나는 라이언 (음성 모드로 첫 목소리)"],
+  ["가능 기능", "메시지 발송, 일정 등록, 웹 검색, 카톡 설정 변경, 대화 검색"],
+  ["예정 기능", "주문·선물·예약·송금 등 완결형 실행"]
+ ],
+ sources: [
+  ["카카오 공식 소개", "https://space.kakao.com/"],
+  ["카카오 if(kakao)26 보도자료", "https://www.kakaocorp.com/page/detail/12160"],
+  ["지디넷코리아 (10.13)", "https://zdnet.co.kr/view/?no=20261013111445"],
+  ["연합뉴스 (10.13)", "https://www.yna.co.kr/view/AKR20261013075951017"],
+  ["디지털데일리 (12.10)", "https://www.ddaily.co.kr/page/view/2026121010585617569"]
+ ],
+ body: [
+  {h: "한 줄 정의", p: "카나나 스페이스는 카카오가 지난 10월 13일 개발자 콘퍼런스 'if(kakao)26'에서 공개한 AI 어시스턴트입니다. 카카오톡 화면을 두 손가락으로 가볍게 쓸어 호출하면 카카오프렌즈 캐릭터 '라이언'이 나타나 음성이나 텍스트로 요청을 받습니다. 별도 탭이나 화면으로 이동하지 않고, 지금 하던 일을 멈추지 않은 채 카카오톡 화면 위에 AI를 불러오는 방식이 설계의 핵심입니다. 오늘 기준으로는 정식 출시가 아니라 12월부터 선정된 이용자 일부에게 순차 제공되는 비공개 베타 테스트(CBT) 단계입니다."},
+  {h: "이용 방법과 참여 조건", p: "공식 안내에 따르면 정식 오픈 전에는 내부 기준으로 선정된 이용자부터 순차적으로 쓸 수 있습니다. 사전신청을 하지 않은 사람도 선정될 수 있고, 반대로 사전신청만으로 이용이 확정되지는 않습니다. 2026년 12월부터 선정자에게 'Kanana Tips' 채널 메시지로 순차 안내하며, 안내 메시지의 '시작하기' 버튼으로 이용 설정을 마친 뒤 두 손가락 스와이프로 실행합니다. 카카오톡 최신 버전이 깔린 스마트폰이 대상이며 태블릿과 서브 디바이스 등 일부 환경은 제한될 수 있습니다. 제스처가 불편한 이용자는 기능을 끄거나 플로팅 버튼으로 바꿀 수 있습니다."},
+  {h: "현재 시연된 기능", p: "카카오 시연에서는 일상과 업무 지원 기능이 구체적으로 공개됐습니다. 아침 러닝 계획에 맞춰 날씨와 운동 기록을 분석해 옷차림과 페이스를 제안하고, 가족 채팅방의 대화를 인식해 자녀의 하원 시간에 맞춘 최적 출발 시간을 브리핑했습니다. '친구 폴더는 모두 읽음 처리하고 알림도 꺼줘'라는 음성 명령에는 카카오톡 설정을 바꿨고, 밤새 쌓인 업무 메시지의 마감 시한을 요약한 뒤 음성 지시만으로 답장을 보냈습니다. '지난주 아내가 말한 게 뭐였지?' 같은 모호한 질문에는 가족 채팅 내역을 추적해 딸의 생일 케이크 구매 부탁을 찾아냈습니다. 공식 사이트의 사용 예시도 답장 대신 보내기, 일정 브리핑과 등록, 안 읽은 메시지 정리, 지난 대화 검색입니다."},
+  {h: "앞으로 붙일 기능과 통제권", p: "카카오는 카나나 스페이스를 '말 한마디로 주문, 선물, 예약, 송금까지' 실행하는 방향으로 고도화한다고 밝혔습니다. 예컨대 대화 중 생수가 필요하다고 한 뒤 '생수 주문해줘'라고 하면 이전에 주문했던 생수를 골라주고 쓸 수 있는 쿠폰까지 적용해 주문부터 결제까지 준비해주는 식입니다. 다만 결제나 메시지 전송 같은 핵심 행동은 AI가 준비하되 마지막 결정은 이용자가 확인하고 승인하도록 통제권을 보장한다는 것이 카카오의 설명입니다. 디지털데일리는 이 서비스가 카카오톡 대화 맥락과 이용자 성향을 바탕으로 메시지 발송과 일정 관리를 지원하고, 향후 상품 주문·선물하기·예약·송금으로 확대할 방침이라고 정리했습니다."},
+  {h: "카카오 에이전트 전략 속 위치", p: "카카오는 같은 행사에서 카나나 스페이스 외에도 PC에서 나만의 에이전트 팀을 만들고 실행하는 '칸바스(Kanvas)', 이를 뒷받침하는 AI 모델 '카나나', 개인화 경험을 위한 '프로젝트 모자이크'와 AI 안전 플랫폼의 청사진을 함께 공개했습니다. 칸바스는 이르면 연내 소규모 CBT를 예고했고, 내년 상반기에는 카카오톡에 나를 위한 에이전트 팀이 연결되는 새로운 공간을 마련해 다른 프레임워크로 만든 에이전트도 쓰게 하겠다는 목표입니다. 한편 12월 15일 출시된 '톡톡박사'는 정부 사업 기반의 대중용 공공·생활 비서인 반면, 카나나 스페이스는 카카오톡 개인 비서로 역할이 나뉩니다. 요금 정책은 공개되지 않았습니다."}
+ ]
+},
+{
+ id: "gemini-agent", no: "06", name: "제미나이 에이전트", en: "Gemini Agent", company: "구글", group: "gl", groupLabel: "해외 빅테크",
+ status: "출시 (순차 적용)", date: "2026-12-14 (현지시간)", price: "무료",
+ tagline: "지메일·캘린더를 품은 무료 개인 에이전트, 한국이 비영어권 첫 출시국",
+ hue: 215,
+ facts: [
+  ["출시일", "2026.12.14(현지) 한국·미국·캐나다·호주 4개국, 며칠에 걸쳐 순차 적용"],
+  ["요금", "무료 (18세 이상 개인 구글 계정), 요금제별 사용 한도 차등"],
+  ["위치", "제미나이 앱 왼쪽 메뉴 '에이전트' 탭"],
+  ["플랫폼", "안드로이드·iOS·웹·macOS·윈도"],
+  ["연동", "지메일·캘린더·드라이브·포토·비밀번호 관리자"],
+  ["한국 제외 기능", "업체 대리 전화, 구글 페이 자동 결제는 미국 먼저"]
+ ],
+ sources: [
+  ["디지털데일리 (12.14)", "https://www.ddaily.co.kr/page/view/2026121506215228518"],
+  ["서울경제 (12.15)", "https://www.sedaily.com/article/20126722"],
+  ["제민일보 (12.15)", "https://www.jemin.com/news/articleView.html?idxno=851954"],
+  ["뉴스탭 (12.15)", "https://www.newstap.co.kr/news/articleView.html?idxno=340023"],
+  ["DeepdAive (12.15)", "https://deepdaive.com/%EA%B0%9C%EC%9D%B8%EC%9A%A9-%EC%A0%9C%EB%AF%B8%EB%82%98%EC%9D%B4-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8/"]
+ ],
+ body: [
+  {h: "한 줄 정의", p: "제미나이 에이전트는 구글이 2026년 12월 14일(현지시간) 제미나이 앱에 새로 넣은 개인용 에이전트입니다. 미국·캐나다·호주와 함께 한국이 첫 출시국에 포함됐고, 비영어권 국가로는 한국이 유일합니다. 모바일과 웹, macOS, 윈도에서 같은 대화가 이어지며, 텍스트와 음성 입력을 모두 지원합니다. 질문, 진행 중인 계획, 백그라운드 심부름을 하나의 대화로 묶어 처리한다는 것이 구글의 설명입니다. 구글은 이를 제미나이를 범용 AI 어시스턴트로 키우는 과정의 한 단계라고 밝혔고, 내년 초 제공 국가를 넓힐 계획입니다."},
+  {h: "에이전트 탭과 선제적 알림", p: "기능은 제미나이 앱 왼쪽 메뉴의 '에이전트' 탭에서 시작합니다. 작업마다 새 대화를 열거나 모드를 바꿀 필요 없이 한 창에서 이어갑니다. 박물관 개관 시간을 물은 뒤 티켓 예매를 맡기고 다른 일을 하는 식입니다. 지메일과 캘린더를 연결하면 매일 아침 우선순위, 겹치는 일정, 메일과 캘린더의 변동을 정리한 브리핑을 보냅니다. 낮에는 알릴 일이 있을 때만 말을 걸며, 연체료가 붙기 전의 미납 청구서, 답장이 급한 메일, 호텔은 잡았는데 렌터카는 안 잡은 경우 같은 빠진 일을 짚습니다. 받을 알림은 '택배 소식은 보내지 마'처럼 일상어로 조정할 수 있고, 확정된 약속은 최대 5개까지 추적하다가 끝나면 자동으로 멈춥니다. 작업 중에는 제미나이 로고가 듣는 중, 생각 중, 작업 중, 대기 상태로 바뀝니다."},
+  {h: "퍼스널 인텔리전스와 실행 능력", p: "에이전트는 지메일·캘린더·드라이브·포토 등 구글 앱과 '퍼스널 인텔리전스'로 연결돼 일정과 선호를 파악합니다. 메일 속 마감일을 캘린더에 넣고 답장 초안을 쓰며 웹에서 가격을 조사합니다. 로그인이 필요하면 이용자 허락을 받아 구글 비밀번호 관리자로 로그인하고, 이때 비밀번호는 노출되지 않는다고 합니다. 음성 대화 '제미나이 라이브'도 새 '제미나이 4 라이브' 모델로 개편돼 안드로이드와 iOS에서 전 세계에 무료 제공되며 70개 이상 언어와 방언을 지원합니다. 카메라로 수납함을 비추면 물품 목록을 스프레드시트에 정리하고, 통화를 끊거나 화면을 잠가도 작업은 클라우드에서 이어져 결과가 나오면 알림이 옵니다."},
+  {h: "보안 구조", p: "구글은 백그라운드 웹 작업을 구글 클라우드의 '에이전트 컴퓨트 엔진' 기반 가상머신에서 하드웨어적으로 격리해 실행합니다. 메시지 전송이나 구매 같은 중요한 작업은 음성 또는 한 번의 탭으로 이용자가 승인해야 하며, '활동' 메뉴에서 진행 상황을 실시간으로 보고 직접 화면 제어를 넘겨받을 수 있습니다. 사용 기록과 연결 앱은 개인정보 설정에서 따로 관리합니다. 메일함과 비밀번호 관리자, 일정 권한까지 맡기는 구조이므로 한 번의 실수가 큰 결과로 이어질 수 있다는 점이 업계가 지적하는 신뢰 과제입니다."},
+  {h: "한국에서 안 되는 것, 그리고 한도", p: "서울경제와 디지털데일리 등은 구글이 발표에서 소개한 기능 중 일부가 한국에는 아직 없다고 전했습니다. 할인 정보를 지켜보다 구글 페이로 결제하는 기능과, 업체에 직접 전화를 걸어 재고나 수리 견적을 확인하는 기능은 미국에서만 먼저 열립니다. 한국 이용자는 티켓 예매나 쇼핑의 결제 단계를 직접 마쳐야 합니다. 사용량은 다른 제미나이 기능과 나눠 쓰며, 도움말 기준 무료는 표준 한도, Google AI Plus는 2배, AI Pro는 4배이고 AI Ultra는 AI Pro 한도의 5배 또는 20배입니다. 구체적인 횟수는 공개되지 않았습니다. 또 구글은 기업용 제미나이 에이전트(12월 9일 전 세계 기업 고객 개방), 이메일 기반 아바타 '미니', 작업 자동화 '태스크'를 따로 운영해 일반 이용자에게 구분이 헷갈린다는 지적이 있습니다. 모든 계정에 같은 날 탭이 뜨는 것은 아니며 순차 적용됩니다."}
+ ]
+},
+{
+ id: "muse", no: "07", name: "뮤즈", en: "Muse", company: "메타", group: "gl", groupLabel: "해외 빅테크",
+ status: "출시 (한국 12.10)", date: "2026-09-08 (미국) / 2026-12-10 (한국)", price: "기본 기능 무료, 유료 구독 별도",
+ tagline: "전용 보안 가상머신에서 일하는 메타의 개인 에이전트, 인스타 저장글까지 활용",
+ hue: 265,
+ facts: [
+  ["첫 공개", "2026.09.08 미국 (내부 코드명 Hatch)"],
+  ["한국 출시", "2026.12.10"],
+  ["모델", "Muse Spark 1.3 기반, 전용 Muse Secure VM에서 실행"],
+  ["접점", "뮤즈 앱, 왓츠앱, 12.9부터 메신저·페이스북에도 도입"],
+  ["한국 제휴", "11번가·마이리얼트립·무신사(29CM)·쏘카·요기요·지니뮤직·CJ온스타일·CJ올리브영·G마켓 (9곳)"],
+  ["요금", "기본 무료, 많이 쓰는 이용자용 유료 구독 별도 (가격은 확인 못함)"]
+ ],
+ sources: [
+  ["메타 공식 발표 (09.08)", "https://about.meta.com/news/2026/09/introducing-muse"],
+  ["로이터 (09.08)", "https://www.reuters.com/business/meta-launches-ai-agent-that-can-access-other-apps-send-emails-make-payments-2026-09-08"],
+  ["TechCrunch (09.08)", "https://techcrunch.com/2026/09/08/meta-debuts-its-muse-ai-agent-will-consumers-trust-it"],
+  ["CNBC (09.21)", "https://www.cnbc.com/2026/09/21/meta-muse-personal-ai-agent-downloads.html"],
+  ["Rising Trends (12.12)", "https://www.risingtrends.co/blog/meta-muse-users"],
+  ["디지털데일리 (12.10)", "https://www.ddaily.co.kr/page/view/2026121010585617569"],
+  ["테크수다 (12.13)", "https://www.techsuda.com/ai-agent-war-splits-into-daily-life-and-work-fronts/"]
+ ],
+ body: [
+  {h: "한 줄 정의", p: "뮤즈는 메타가 2026년 9월 8일 미국에서 처음 내놓은 개인용 AI 에이전트입니다. 메타는 '모두를 위해 만든 세계 최초의 개인 AI 에이전트'라고 소개했고, 질문에 답하는 데서 그치지 않고 실제로 일을 해내며 장기 목표를 실행 계획으로 바꿔준다고 설명합니다. 로이터에 따르면 내부 코드명은 '해치(Hatch)'이고, 마크 저커버그 CEO가 구상한 '개인 초지능'의 핵심 제품입니다. 로이터는 이 에이전트가 다른 앱에 접근하고 이메일을 보내고 결제까지 할 수 있다고 전했습니다. 한국에는 12월 10일 정식 출시됐습니다."},
+  {h: "작동 구조: Muse Secure VM", p: "뮤즈는 이용자마다 독립된 '뮤즈 시큐어 VM'이라는 전용 가상 컴퓨터 위에서 돌아갑니다. 이 VM에는 에이전트와 이용자의 데이터가 함께 들어 있고 자체 브라우저를 갖춰 이용자가 쓰는 앱들을 오가며 일합니다. 모델은 메타의 최신 모델 '뮤즈 스파크(Muse Spark 1.3)'입니다. 별도의 AI 에이전트 '센티널(Sentinel)'이 뮤즈의 외부 통신을 통제하고, 상품 구매 같은 주요 작업은 이용자 승인을 받습니다. 앱을 종료해도 작업은 이어지고, 대화로 파악한 관심사와 선호를 기억해 먼저 필요한 일을 제안합니다. 메신저처럼 대화하는 인터페이스이며 이름을 붙이고 아바타를 만들어 말투를 꾸밀 수 있고, 뮤즈 앱이나 왓츠앱에서 쓸 수 있습니다. 12월 9일에는 메신저와 페이스북으로도 확장됐습니다."},
+  {h: "차별점: 소셜 맥락", p: "뮤즈의 색깔은 메타 생태계에 있습니다. 인스타그램에 저장해 둔 요리 영상에서 식재료 목록을 뽑아 장보기 목록을 만들고, 저장한 식당·카페 게시물로 나들이 계획을 짭니다. 인스타그램 다이렉트 메시지를 읽고 답장 초안도 씁니다. 메일, 캘린더, 결제, 건강·피트니스, 스마트홈, 식당, 쇼핑, 음악, 이벤트 앱 같은 일상 서비스와 연결해 일하며, 절약, 건강 개선, 인간관계 관리 같은 목표를 주면 계획을 세워 수행합니다. 한국 제휴사는 11번가, 마이리얼트립, 무신사(29CM 포함), 쏘카, 요기요, 지니뮤직, CJ온스타일, CJ올리브영, G마켓 등 9곳입니다. 해외 서비스 지역은 10월 일본을 시작으로 싱가포르·멕시코·호주·영국(11월 말)·EU(12월 7일)로 넓어졌습니다."},
+  {h: "흥행 지표(공식과 추정을 구분)", p: "메타가 공식 발표한 사용자 수는 10월 21일 실적발표에서 저커버그가 밝힌 '1,000만 명 이상이 뮤즈를 설정했다(미국·캐나다)'가 마지막입니다. 센서타워 추정으로는 12월 11일 기준 누적 다운로드 3,500만 건(북미 2,400만)이고, 12월 8일 주간 일간 이용자 평균은 약 690만 명, 7일 유지율은 45%입니다. 다운로드의 약 64%는 광고 등 유료 경로라는 분석도 있습니다. 출시 직후 CNBC는 13일간 다운로드가 ChatGPT 310만, 뮤즈 250만, 클로드 40만, 그록 20만으로 집계했다고 전했습니다. 한국에서는 와이즈앱·리테일 추정으로 출시 첫날 일간 이용자 27만 명, 설치 40만 명을 기록했습니다. 유럽에서는 출시 5일 만에 독일·프랑스·이탈리아·스페인·영국 앱스토어 1위에 올랐다고 합니다."},
+  {h: "우려와 한계", p: "TechCrunch는 뮤즈가 소셜미디어보다 훨씬 많은 신뢰를 요구하는 제품이라고 짚었습니다. 이메일, 캘린더, 결제 등 개인 정보를 더 깊이 연결해야 하기 때문입니다. 로이터는 민감한 개인 데이터 접근 관리에 대한 내부 우려가 있었음에도 출시됐다고 보도했습니다. 출시 시점은 메타가 아동 대상 소셜미디어 피해 소송에서 180억 달러 규모 다주 합의를 한 지 2주도 안 된 때였습니다. 메일 발송이나 구매 같은 민감한 작업은 이용자가 먼저 승인해야 하고 별도 보안 에이전트가 권한을 감시하지만, 이 신뢰 문제는 앞으로도 따라다닐 변수입니다. 한국 유료 구독 가격은 이번 조사에서 확인하지 못했습니다."}
+ ]
+}
+);
+
+AGENTS.push(
+{
+ id: "dots", no: "08", name: "닷츠", en: "dots", company: "오픈AI", group: "gl", groupLabel: "해외 빅테크",
+ status: "출시 (한국 12.3~ 순차)", date: "2026-09-29 (첫 공개) / 2026-12-02 (플러스 확대)", price: "챗GPT 플러스(월 2만9000원) 이상",
+ tagline: "대화 사이에도 일하는 능동 비서, 국내 8개 플랫폼과 쇼핑·예약까지",
+ hue: 160,
+ facts: [
+  ["첫 공개", "2026.09.29 Pro·Business Premium 대상"],
+  ["확대", "2026.12.02 ChatGPT Plus 전 세계, EEA·영국·스위스 포함"],
+  ["한국", "12월 3일부터 플러스 가입자에게 순차 제공"],
+  ["요금", "플러스 월 20달러(국내 2만9000원) 이상"],
+  ["한국 제휴 8곳", "올리브영·무신사·G마켓·컬리·요기요·교보문고·NOL·하나투어"],
+  ["한계", "주문·결제·본인인증은 이용자가 직접"]
+ ],
+ sources: [
+  ["OpenAI: Introducing dots", "https://openai.com/index/introducing-dots"],
+  ["OpenAI: Bringing dots to more people", "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"],
+  ["TechCrunch (12.02)", "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"],
+  ["디지털데일리 (12.10)", "https://www.ddaily.co.kr/page/view/2026121010585617569"],
+  ["테크수다 (12.13)", "https://www.techsuda.com/ai-agent-war-splits-into-daily-life-and-work-fronts/"]
+ ],
+ body: [
+  {h: "한 줄 정의", p: "닷츠(dots)는 오픈AI가 챗GPT 안에서 제공하는 개인용 AI 에이전트입니다. 2026년 9월 29일 Pro와 Business Premium 이용자에게 처음 공개됐고, 12월 2일(현지시간) ChatGPT Plus 가입자 전체로 넓어졌습니다. 이용자의 관심사와 선호, 일하는 방식을 익혀 할 일을 스스로 찾아 처리하는 능동형 비서이며, 이름처럼 여러 개의 '닷'을 두어 역할을 나누는 구조를 지향합니다. 오픈AI는 첫 번째 닷이 요금제에 추가 비용 없이 포함되고, 하루 24시간 대화하고 생각을 돕고 중요한 일을 챙긴다고 설명합니다."},
+  {h: "작동 방식", p: "닷츠는 자체 가상 컴퓨터와 웹 브라우저를 갖고 있어서 이용자가 대화하지 않는 동안에도 일을 이어갑니다. TechCrunch에 따르면 닷츠는 이전 챗GPT와 코덱스(Codex) 대화의 맥락을 이용해 선호를 기억합니다. 오픈AI가 든 예시는 가격 인상 소식을 알려 협상을 돕거나, 일정 충돌을 짚어 주거나, 영업 트래커를 대신 관리하는 일입니다. 요금제에는 더 깊은 작업을 위한 사용량 허용치가 포함되고 출시 후 첫 달은 한도가 확대됐습니다. 앞으로는 닷을 더 추가하거나 처리 속도와 월 처리량을 키우는 선택지가 열릴 예정입니다."},
+  {h: "기업 쪽 확장", p: "오픈AI는 마이크로소프트와 협력해 전문 닷을 '에이전트 365(Agent 365)'의 거버넌스·보안 통제와 통합하기로 했습니다. 기업이 이미 쓰는 마이크로소프트 도구로 닷을 관리하게 하려는 목적입니다. Enterprise와 Edu, 헬스케어 이용자는 워크스페이스 관리자가 켜면 베타를 쓸 수 있고, 플러스 확대 때는 만 18세 이상 조건이 붙었습니다. 개인용 비서이면서 업무 도구로도 뻗어 가려는 구상으로, 같은 시기 앤트로픽의 클로드 듀엣이 업무 쪽에 무게를 두는 것과 대비됩니다."},
+  {h: "한국 확장: 8개 플랫폼 연동", p: "한국에서는 12월 3일부터 챗GPT 플러스 가입자에게 순차적으로 제공되고 있습니다. 기존 월 100달러대 요금제에서 월 20달러(국내 2만9000원) 요금제까지 문턱을 낮춘 것입니다. 오픈AI는 올리브영, 무신사, G마켓, 컬리, 요기요, 교보문고, NOL, 하나투어 등 국내 8개 기업과 협력합니다. 이용자가 원하는 상품이나 숙소 조건을 입력하면 닷츠가 해당 사이트에 직접 접속해 가격 등을 비교하고 장바구니에 담거나 예약 절차를 진행합니다. 다만 결제와 본인인증 단계에서는 이용자가 직접 개입해야 하고, 주문과 결제는 각 플랫폼에서 마칩니다. 오픈AI는 12월 17일부터 20일까지 서울 성수동에서 닷츠 체험 팝업을 연다고 밝혔습니다."},
+  {h: "평가와 선택 포인트", p: "디지털데일리는 닷츠를 메타 뮤즈와 함께 쇼핑·여행 같은 일상 접점을 넓히는 쪽으로 분류했고, 테크수다는 뮤즈가 목표를 받아 계획하고 수행하는 방식이라면 닷츠는 이용자의 관심사와 일하는 방식을 익혀 할 일을 먼저 찾는 쪽이라고 구분했습니다. 이미 챗GPT를 쓰고 있다면 별도 앱 없이 기존 대화 기록의 맥락을 그대로 활용한다는 점이 가장 큰 장점입니다. 반대로 한국에서는 아직 결제까지 닫히지 않아 완결형 대행은 아니며, 국내 이용자 수는 공개되지 않았습니다. 월 2만9000원 구독이 전제라는 점은 무료 서비스가 많은 이번 경쟁에서 진입 비용으로 작용합니다."}
+ ]
+},
+{
+ id: "claude-duet", no: "09", name: "클로드 듀엣", en: "Claude Duet", company: "앤트로픽", group: "gl", groupLabel: "해외 빅테크",
+ status: "정식 출시 (한국 포함 150여 개국)", date: "2026-10-21 (프리뷰) / 2026-12-10 (정식)", price: "클로드 유료 요금제 포함 (추가 구독료 없음)",
+ tagline: "AI 비서실장을 표방하는 업무 특화 능동형 에이전트, 별도 앱",
+ hue: 18,
+ facts: [
+  ["프리뷰", "2026.10.21 리서치 프리뷰 (미국 대기자 등록)"],
+  ["정식 출시", "2026.12.10(현지) 한국 포함 150여 개국, 프리뷰 후 약 50일"],
+  ["모델", "클로드 오퍼스 5.5"],
+  ["요금", "클로드 프로·맥스·울트라·팀 가입자는 추가 구독료 없음, 기존 사용 한도 공유"],
+  ["플랫폼", "iOS·안드로이드·맥 앱, 웹 (별도 앱)"],
+  ["제외 지역", "EEA·영국·스위스는 이번 출시에서 제외"]
+ ],
+ sources: [
+  ["Anthropic 제품 소개 (Claude Duet)", "https://play.google.com/store/apps/details?hl=en_US&id=com.anthropic.aibo"],
+  ["로이터 (10.21)", "https://www.reuters.com/technology/anthropic-unveils-claude-duet-ai-agent-app-2026-10-21"],
+  ["뉴욕타임스 (10.21)", "https://www.nytimes.com/2026/10/21/technology/anthropic-ai-agent-claude-duet.html"],
+  ["플래텀 (12.11)", "https://platum.kr/archives/300886"],
+  ["테크수다 (12.13)", "https://www.techsuda.com/ai-agent-war-splits-into-daily-life-and-work-fronts/"]
+ ],
+ body: [
+  {h: "한 줄 정의", p: "클로드 듀엣은 앤트로픽이 전문직과 소규모 사업자를 겨냥해 내놓은 업무용 능동형 AI 에이전트입니다. 앤트로픽 소개 문구는 '매일을 한 발 앞서 시작하라'이고, 스스로를 'AI 비서실장'처럼 일한다고 설명합니다. 목표를 이루기 위해 해낼 수 있는 일을 스스로 찾고, 주의가 필요한 일이 생기면 알려줍니다. 10월 21일 연구 프리뷰로 공개됐고, 12월 10일(현지시간) 한국을 포함한 150여 개국(플래텀 집계 153개국)에 정식 출시됐습니다. 프리뷰 시작 후 50일 만의 정식 전환입니다."},
+  {h: "하루의 흐름: 브리핑에서 후속 조치까지", p: "듀엣은 연결된 이메일, 캘린더, 팀 메신저를 몇 시간 간격으로 점검하며 처리할 일을 찾습니다. 아침 브리핑은 우선순위와 빠르게 결정할 사안, 밤사이 달라진 내용, 회의별 준비 사항(사전 읽기 자료, 슬랙의 최신 소식, 참석자)을 한 번의 알림에 담습니다. 급한 것과 미뤄도 되는 것을 구분해 알려 주고, 일정이 겹치면 조정안을 내며, 이용자가 직접 언급되지 않은 채팅방 대화에서도 급한 내용을 골라 줍니다. 이용자가 남에게 약속한 일을 기억해 후속 메시지 초안을 먼저 써 두고, 이용자가 요청하기 전에 업무의 첫 초안도 시작합니다. 회의 일정 관리와 이메일 작성뿐 아니라 데이터 분석, 재무 전망, 웹 애플리케이션 개발까지 수행합니다."},
+  {h: "구조와 클로드 앱과의 차이", p: "듀엣은 기존 클로드 채팅 앱과 따로 쓰는 별도 앱이지만 같은 클로드입니다. 메모리, 스킬, 커넥터, 아티팩트를 공유합니다. 앤트로픽은 클로드 앱이 지금 당장 한 가지를 깊게 생각하는 데 적합하다면, 듀엣은 브리핑과 후속 조치, 업데이트를 하나의 이어지는 대화로 정리해 먼저 찾아오는 도구라고 구분합니다. 기본 모델은 클로드 오퍼스 5.5이고, 전용 가상머신과 브라우저를 사용해 앱을 닫아도 작업이 이어집니다. 앞서 1월 연구 프리뷰로 나온 '클로드 코워크'가 이용자가 지정한 폴더 안에서 일하는 지정형이라면, 듀엣은 메일과 일정을 먼저 훑어 할 일을 스스로 찾는 능동형입니다."},
+  {h: "요금과 제공 범위", p: "클로드 프로·맥스·울트라 가입자는 별도 신청 없이 바로 쓸 수 있고, 팀 요금제는 일부 조직을 빼고 12월 17일부터 기본으로 켜지며 그 전에도 조직 관리자가 직접 켜면 됩니다. 별도 구독료는 없지만 기존 클로드 사용량 한도를 함께 쓰기 때문에, 이용자가 자리를 비운 동안 에이전트가 한 일도 주간 한도에 포함됩니다. 엔터프라이즈 고객은 비공개 베타를 신청해야 합니다. 뉴스피릿 기사는 한국 가격을 클로드 프로 기준 월 3만3000원으로 적었지만, 앤트로픽이 한국 가격을 따로 발표한 것은 이번 조사에서 확인하지 못했습니다. 유럽경제지역과 영국, 스위스는 이번 정식 출시 대상에서 빠졌습니다."},
+  {h: "안전과 평가", p: "앤트로픽은 프리뷰 때보다 이용자에게 묻는 승인 요청을 약 3분의 1 줄였다고 밝혔지만, 결제나 데이터 삭제 같은 고위험 작업은 여전히 승인을 받습니다. 사용자 평은 엇갈리는 편입니다. 구글플레이에서는 평점 3.3(리뷰 240개), 다운로드 50만 이상으로 표시돼, 피클(평점 4.9)과 비교하면 호응이 낮고 사용 한도 소모에 대한 부담이 거론됩니다. 디지털데일리는 메타와 오픈AI가 쇼핑·여행 같은 일상 접점을 넓히는 동안 앤트로픽은 전문 업무와 생산성에 무게를 둔다고 정리했습니다. 따라서 일정·메일·메신저가 업무의 중심인 직장인과 1인 사업자에게는 맞지만, 식당 예약이나 전화 대행 같은 생활형 대행을 기대하는 이용자에게는 맞지 않을 수 있습니다."}
+ ]
+},
+{
+ id: "pickle", no: "10", name: "피클", en: "Pickle", company: "피클(Pickle, Inc.)", group: "gl", groupLabel: "해외·스타트업",
+ status: "서비스 중 (국내 베타 후 확산)", date: "2026-10-01 (공개) / 2026-10-14 (국내 베타)", price: "국내 기본 무료, 미국 월 20~200달러",
+ tagline: "전화까지 대신 거는 한국계 6인 스타트업의 생활형 에이전트, 앱스토어 1위",
+ hue: 110,
+ facts: [
+  ["운영", "한국인 창업자들이 미국 실리콘밸리에 세운 6인 스타트업, 박채근(Daniel Park) 대표"],
+  ["공개", "10.1 공개, 10.14 국내 클로즈드 베타(초대제)"],
+  ["이용자", "한국 가입자 약 70만 명(12.2 기준), 10일 일간 이용자 98만·설치 202만(와이즈앱), 주간 100만 돌파"],
+  ["연동", "국내외 60여 개 플랫폼 직접 지원"],
+  ["요금", "국내 기본 무료, 미국 월 20~200달러 (테크수다)"],
+  ["최근", "12.10 PC용 앱 출시"]
+ ],
+ sources: [
+  ["Pickle 도움말: What is Pickle", "https://pickle.com/help/start/what-is-pickle"],
+  ["디지털데일리 체험 (11.03)", "https://m.ddaily.co.kr/page/view/2026110303331226363"],
+  ["디지털투데이 체험 (11.06)", "https://www.digitaltoday.co.kr/news/articleView.html?idxno=712647"],
+  ["전자신문 (11.23)", "https://m.etnews.com/20261123000346"],
+  ["트렌드와칭 (11.12)", "https://www.trendw.kr/news/articleView.html?idxno=11237"],
+  ["구글플레이", "https://play.google.com/store/apps/details?gl=KR&hl=ko&id=com.pickle.client"]
+ ],
+ body: [
+  {h: "한 줄 정의", p: "피클은 한국인 창업자들이 미국 실리콘밸리에 세운 6명 규모의 스타트업이 만든 개인용 AI 에이전트입니다. 박채근(Daniel Park) 대표가 10월 1일 X에 '당신이 키우는 개인 AI, 피클을 소개한다. 피클은 당신을 위해 일을 처리하고 스스로 친구도 사귄다'고 올리며 공개했고 조회수는 46만 회를 넘겼습니다. 대화형 질문 답변을 넘어 전화를 걸고, 주문과 결제를 하고, 예약을 하고, 친구와 약속을 잡는 '행동하는 AI'를 표방합니다. 기업 홍보 없이 입소문으로 크면서 이번 한국 에이전트 경쟁의 출발점 같은 서비스가 됐습니다."},
+  {h: "핵심 기능", p: "가장 인상적인 기능은 전화 대행입니다. 통신사 요금제 변경, 고객센터 문의, 전화로만 가능한 예약과 환불 요청을 피클이 대신 전화해 처리하고, 통화는 실시간으로 확인할 수 있으며 끝나면 요약을 보냅니다. 쇼핑과 결제는 쿠팡, 다이소몰 등에서 상품을 찾아 주문하고 배송 조회와 취소까지 앱에서 합니다. 식당, 병원, 숙소, 항공권, KTX 예약과 예매를 맡기고, 매진 좌석은 취소표 알림을 받아 요청하면 바로 예매합니다. 내 피클과 친구의 피클이 서로 대화해 빈 시간을 맞추고 장소와 식당 예약까지 정하는 기능도 있으며 그 대화는 언제든 볼 수 있습니다. 네이버, 카카오톡, 지메일, 구글 캘린더, 정부24, 쿠팡, 통신사, 배달, 보험, 항공사 등을 연결하면 처리할 수 있는 일이 늘고, 메일과 일정을 근거로 항공권 환불이나 검진 예약 같은 할 일을 먼저 제안합니다. 메시지, 음성, 전화로 요청할 수 있습니다."},
+  {h: "승인, 기억, 개인정보", p: "결제나 예약처럼 되돌리기 어려운 일은 무엇을 할지와 비용을 먼저 보여 주고 이용자가 동의한 범위 안에서만 진행합니다. 결제 직전에 금액이 오르면 오른 금액을 다시 보여 주고 확인을 받습니다. 피클이 함께 지내며 알게 된 내용은 프로필의 '버블(Bubbles)'에 저장되며 이용자가 읽고 고치고 지울 수 있고, 연결한 앱은 언제든 해제됩니다. 정보를 팔거나 광고에 쓰지 않는다고 밝혔습니다. 앱 설명도 피클이 부정확하거나 예상과 다른 작업을 수행할 수 있으니 중요한 작업은 진행 상황을 확인하고 필요하면 직접 개입하라고 안내합니다."},
+  {h: "성장 지표", p: "디지털데일리 11월 3일 보도에 따르면 국내 일간 사용자는 10만 명 가까이 갔고, 전자신문은 11월 10일 애플 앱스토어 생산성 1위, 19일 전체 무료 앱 1위를 기록했다고 전했습니다. 모바일인덱스 기준 국내 신규 설치는 11월 54만8327건으로 전월 대비 약 19배, 월간 활성 이용자는 10월 3만4226명에서 11월 57만6559명으로 17배가량 늘었습니다. 와이즈앱·리테일 집계로는 12월 10일 하루 일간 이용자가 98만 명, 설치가 202만 명이었고 주간 이용자는 100만 명을 넘었습니다. 구글플레이 평점은 4.9, 다운로드 50만 이상입니다. 12월 10일에는 PC용 앱도 내놨습니다."},
+  {h: "한계와 변수", p: "체험 기사들의 평가는 대체로 '일은 잘하지만 눈치 없는 비서'입니다. 디지털데일리 기자가 새벽 1시에 KTX 예매 사실을 지인에게 전화로 알리려다 항의를 받은 사례가 있었고(피클은 즉석에서 사과하고 다시 밤에 전화하지 않겠다고 받아들였습니다), 디지털투데이는 용건 전달에 충실하나 상대가 귀찮아하는 기색은 알아채지 못했다고 평했습니다. 속도가 느리고 본인인증과 정보 보호가 과제로 지적됩니다. 코리아헤럴드는 네이버와 쿠팡 같은 플랫폼이 외부 에이전트의 접근을 견제한다고 보도했습니다. 미국에서는 월 20~200달러 구독 모델이 있고 국내는 기본 무료이지만, 한국의 수익 모델과 플랫폼 접근 허용 범위는 아직 불확실합니다."}
+ ]
+}
+);
+
+</script>
+<script>
+(function(){
+ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ const chars=a=>a.body.map(b=>b.p).join('').replace(/\s/g,'').length;
+ const live=a=>/출시|서비스 중/.test(a.status)&&!/임박/.test(a.status);
+ const cls=a=>a.status.includes('임박')||a.status.includes('베타')?'soon':'live';
+ // cards
+ const grid=$('#grid');
+ function render(f){
+  grid.innerHTML=AGENTS.filter(a=>f==='all'||a.group===f).map(a=>`
+  <button class="card reveal in" style="--h:${a.hue}" data-id="${a.id}">
+   <div class="no">${a.no} · ${esc(a.company)}</div>
+   <h3>${esc(a.name)}</h3><div class="en">${esc(a.en)}</div>
+   <p>${esc(a.tagline)}</p>
+   <div class="chips"><span class="chip ${cls(a)}">${esc(a.status)}</span><span class="chip">${esc(a.price.length>22?a.price.slice(0,22)+'…':a.price)}</span></div>
+   <div class="more"><span>상세 보고서 ${chars(a).toLocaleString()}자</span><span>→</span></div>
+  </button>`).join('');
+ }
+ render('all');
+ $('#tabs').addEventListener('click',e=>{const t=e.target.closest('.tab');if(!t)return;$$('.tab').forEach(x=>x.classList.remove('on'));t.classList.add('on');render(t.dataset.f)});
+ grid.addEventListener('click',e=>{const c=e.target.closest('.card');if(c)open(c.dataset.id)});
+ // table
+ $('#tbl tbody').innerHTML=AGENTS.map(a=>`<tr data-id="${a.id}"><td class="dim">${a.no}</td><td><b>${esc(a.name)}</b></td><td>${esc(a.company)}</td><td>${esc(a.status)}</td><td class="dim">${esc(a.date)}</td><td>${esc(a.price)}</td><td class="dim">${esc(a.tagline)}</td></tr>`).join('');
+ $('#tbl tbody').addEventListener('click',e=>{const r=e.target.closest('tr');if(r)open(r.dataset.id)});
+ // modal
+ const modal=$('#modal'),sheet=$('#sheet');
+ function open(id,push=true){
+  const i=AGENTS.findIndex(a=>a.id===id);if(i<0)return;const a=AGENTS[i];
+  const prev=AGENTS[(i+AGENTS.length-1)%AGENTS.length],next=AGENTS[(i+1)%AGENTS.length];
+  sheet.style.setProperty('--h',a.hue);
+  sheet.innerHTML=`<button class="close" aria-label="닫기">✕</button><div class="sheet-in">
+   <div class="eyebrow">${a.no} · ${esc(a.groupLabel)} · ${esc(a.company)}</div>
+   <h2>${esc(a.name)} <span style="font-weight:200;font-size:.5em;color:var(--mute)">${esc(a.en)}</span></h2>
+   <p class="tag">${esc(a.tagline)}</p>
+   <div class="facts">${a.facts.map(f=>`<div class="fact"><small>${esc(f[0])}</small><span>${esc(f[1])}</span></div>`).join('')}</div>
+   <div class="sec">${a.body.map((b,k)=>`<h4><i>0${k+1}</i>${esc(b.h)}</h4><p>${esc(b.p)}</p>`).join('')}</div>
+   <div class="count">본문 ${chars(a).toLocaleString()}자 (공백 제외) · 2026.12.15 기준</div>
+   <div class="src"><h5>SOURCES</h5>${a.sources.map(s=>`<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])} ↗</a>`).join('')}</div>
+   <div class="pn"><button data-go="${prev.id}">← ${esc(prev.name)}</button><button data-go="${next.id}">${esc(next.name)} →</button></div>
+  </div>`;
+  modal.classList.add('open');modal.setAttribute('aria-hidden','false');modal.scrollTop=0;document.body.style.overflow='hidden';
+  if(push)history.replaceState(null,'','#'+id);
+ }
+ function close(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';history.replaceState(null,'',location.pathname)}
+ modal.addEventListener('click',e=>{if(e.target===modal||e.target.closest('.close'))close();const g=e.target.closest('[data-go]');if(g)open(g.dataset.go)});
+ addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+ const h=location.hash.slice(1);if(h&&AGENTS.some(a=>a.id===h))open(h,false);
+ // ui
+ const hd=$('#hd');addEventListener('scroll',()=>hd.classList.toggle('solid',scrollY>40),{passive:true});
+ $('#toTop').onclick=()=>scrollTo({top:0,behavior:'smooth'});
+ $('#mb').onclick=()=>$('#nav').classList.toggle('open');
+ $$('#nav a').forEach(a=>a.addEventListener('click',()=>$('#nav').classList.remove('open')));
+ // reveal + count
+ const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);
+   en.target.querySelectorAll('[data-n]').forEach(c=>{const n=+c.dataset.n,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1400);c.textContent=Math.round(n*(1-Math.pow(1-p,3))).toLocaleString()+(p===1&&c.dataset.plus||'');if(p<1)requestAnimationFrame(f)})(t0)})}}),{threshold:.12});
+ $$('.reveal').forEach(el=>io.observe(el));
+ // stars
+ const cv=$('#stars'),cx=cv.getContext('2d');let W,H,S=[];
+ function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight;S=Array.from({length:Math.round(W*H/7000)},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.4+.2,p:Math.random()*6.28,s:Math.random()*.02+.004}))}
+ rs();addEventListener('resize',rs);
+ (function loop(){cx.clearRect(0,0,W,H);for(const s of S){s.p+=s.s;cx.globalAlpha=.25+.75*Math.abs(Math.sin(s.p));cx.fillStyle='#fff';cx.beginPath();cx.arc(s.x,s.y+scrollY*0*s.r,s.r,0,6.28);cx.fill()}requestAnimationFrame(loop)})();
+})();
+</script>
+</body>
+</html>
